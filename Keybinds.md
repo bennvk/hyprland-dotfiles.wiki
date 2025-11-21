@@ -39,12 +39,14 @@
 | `SUPER + P` | Capture tout l’écran et copie dans le presse-papiers |
 | `SUPER + CTRL + P` | Capture une zone sélectionnée de l’écran et copie dans le presse-papiers |
 
-## Contrôle de la luminosité
+## Contrôle de la luminosité / volume
 
 | Raccourci | Action |
 |-----------|----------|
 | `SUPER + [` | `Baisse la luminosité sur l'écran pointé` |
 | `SUPER + ]` | `Augmente la luminosité sur l'écran pointé` |
+| `SUPER + -` | `Baisse le volume` |
+| `SUPER + =` | `Augmente le volume` |
 
 ## Souris
 
